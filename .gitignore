@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+sim_original.py
+nav_original.py

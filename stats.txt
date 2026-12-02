@@ -1,0 +1,4 @@
+no delay: stop_and_turn vs dynamic_window: 42.5% vs 50.0%, p=0.04887
+stop_and_turn: 0 s vs 0.8 s delay: 42.5% vs 24.5%, p=1.493e-09
+dynamic_window: 0 s vs 0.8 s delay: 50.0% vs 29.0%, p=3.257e-09
+dynamic_window: noise 0 vs 0.2 m: 50.0% vs 37.0%, p=0.001563
