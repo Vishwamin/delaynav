@@ -81,6 +81,6 @@ python stress_test.py    # delay and noise
 ```
 
 ## AI assistance
-The simulator, controllers, experiment scripts and analysis scripts were written with Claude (Anthropic),
-which also guided the experimental design. I reproduced the results on my own machine (Windows, Python 3.11),
+The simulator, controllers, experiment scripts and scripts were written with Claude,
+where I designed, analyzed and reproduced the results on my own machine (Windows, Python 3.11),
 made the clearance-weight change in `nav.py`, and ran the experiments.
