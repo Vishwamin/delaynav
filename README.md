@@ -79,8 +79,3 @@ python lidar_predict.py  # development comparison
 python final_test.py     # final test on unused seeds
 python stress_test.py    # delay and noise
 ```
-
-## AI assistance
-The simulator, controllers, experiment scripts and scripts were written with Claude,
-where I designed, analyzed and reproduced the results on my own machine (Windows, Python 3.11),
-made the clearance-weight change in `nav.py`, and ran the experiments.
